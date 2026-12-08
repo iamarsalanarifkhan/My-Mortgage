@@ -10,7 +10,7 @@ const points = [
 
 export const Hero = () => {
   return (
-    <section className="relative flex min-h-screen flex-col overflow-hidden">
+    <section className="relative flex min-h-svh flex-col overflow-hidden">
       <Image
         src="/images/hero.jpg"
         alt=""
@@ -28,18 +28,18 @@ export const Hero = () => {
         className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-brand-950/90 to-transparent"
       />
 
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-6 pt-24 pb-8">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-6 pt-20 pb-6">
         <p className="mb-5 flex items-center gap-3 text-sm font-semibold text-gold">
           <span aria-hidden="true" className="h-px w-8 bg-gold" />
           Mortgage Broker in Dubai, UAE
         </p>
 
-        <h1 className="max-w-[820px] font-heading text-[clamp(40px,min(6vw,9vh),84px)] leading-[1.08] font-semibold text-white">
+        <h1 className="max-w-[820px] font-heading text-[clamp(34px,min(6vw,9svh),84px)] leading-[1.08] font-semibold text-white">
           Your Dream Home. Your Mortgage.{" "}
           <span className="text-gold">Made Simple.</span>
         </h1>
 
-        <p className="mt-5 mb-7 max-w-[560px] text-base text-muted-text md:text-lg">
+        <p className="mt-4 mb-6 max-w-[560px] text-[15px] text-muted-text md:text-lg">
           Compare home loan options from UAE banks and find a mortgage that fits
           your needs. From pre-approval to property ownership, we&apos;re with
           you every step of the way.
@@ -48,13 +48,13 @@ export const Hero = () => {
         <div className="grid gap-3.5 sm:w-fit sm:grid-cols-[repeat(2,1fr)]">
           <Link
             href="/contact-us"
-            className="text-center rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 py-3.5 text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 border border-transparent"
+            className="text-center rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 sm:py-3.5 text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 border border-transparent"
           >
             Find My Mortgage
           </Link>
           <Link
             href="/calculator"
-            className="text-center rounded-full border border-gold px-7 py-3.5 text-[15px] font-semibold text-white transition hover:bg-gold/10"
+            className="text-center rounded-full border border-gold px-7 py-3 sm:py-3.5 text-[15px] font-semibold text-white transition hover:bg-gold/10"
           >
             Calculate My Mortgage
           </Link>
@@ -65,7 +65,7 @@ export const Hero = () => {
           {points.map((point) => (
             <li
               key={point.label}
-              className="flex items-center gap-3.5 py-2.5 text-[14.5px] font-medium text-white md:px-6 md:py-5"
+              className="flex items-center gap-3.5 py-1.5 text-[14.5px] font-medium text-white md:px-6 md:py-5"
             >
               <point.icon size={20} className="text-gold" />
               {point.label}
