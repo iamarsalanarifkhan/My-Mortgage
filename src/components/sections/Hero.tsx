@@ -10,7 +10,7 @@ const points = [
 
 export const Hero = () => {
   return (
-    <section className="relative flex min-h-svh flex-col overflow-hidden">
+    <section className="relative flex min-h-svh flex-col justify-center overflow-hidden md:justify-start">
       <Image
         src="/images/hero.jpg"
         alt=""
@@ -28,7 +28,7 @@ export const Hero = () => {
         className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-brand-950/90 to-transparent"
       />
 
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-6 pt-20 pb-6">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col justify-center px-6 pt-20 pb-6 md:flex-1">
         <p className="mb-5 flex items-center gap-3 text-sm font-semibold text-gold">
           <span aria-hidden="true" className="h-px w-8 bg-gold" />
           Mortgage Broker in Dubai, UAE
@@ -60,12 +60,12 @@ export const Hero = () => {
           </Link>
         </div>
       </div>
-      <div className="relative z-10 px-6 pb-9">
-        <ul className="mx-auto grid max-w-7xl gap-1 md:grid-cols-3 md:divide-x md:divide-gold/25 md:rounded-[18px] md:border md:border-gold/30 md:bg-brand-900/60 md:backdrop-blur-md">
+      <div className="relative z-10 mt-2 px-6 pb-9 md:mt-0">
+        <ul className="mx-auto grid max-w-7xl divide-y divide-gold/25 rounded-2xl border border-gold/30 bg-brand-900/60 px-5 backdrop-blur-md md:grid-cols-3 md:divide-x md:divide-y-0 md:rounded-[18px] md:px-0">
           {points.map((point) => (
             <li
               key={point.label}
-              className="flex items-center gap-3.5 py-1.5 text-[14.5px] font-medium text-white md:px-6 md:py-5"
+              className="flex items-center gap-3.5 py-3.5 text-[14.5px] font-medium text-white md:px-6 md:py-5"
             >
               <point.icon size={20} className="text-gold" />
               {point.label}
