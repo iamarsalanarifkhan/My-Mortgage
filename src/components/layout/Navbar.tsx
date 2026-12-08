@@ -45,7 +45,7 @@ export function NavbarDemo() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <div className="relative w-full">
+    <header className="relative w-full">
       <Navbar>
         {/* Desktop Navigation */}
         <NavBody>
@@ -113,6 +113,6 @@ export function NavbarDemo() {
           </MobileNavMenu>
         </MobileNav>
       </Navbar>
-    </div>
+    </header>
   );
 }
