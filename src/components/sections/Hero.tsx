@@ -34,9 +34,10 @@ export const Hero = () => {
           Mortgage Broker in Dubai, UAE
         </p>
 
-        <h1 className="max-w-[820px] font-heading text-[clamp(34px,min(6vw,9svh),84px)] leading-[1.08] font-semibold text-white">
-          Your Dream Home. Your Mortgage.{" "}
-          <span className="text-gold">Made Simple.</span>
+        <h1 className="max-w-6xl font-heading text-[clamp(36px,min(5.5vw,8svh),80px)] leading-[1.08] font-semibold text-white">
+          <span className="block sm:inline">Your Dream Home.</span>{" "}
+          <span className="block sm:inline">Your Mortgage.</span>
+          <span className="block text-gold">Made Simple.</span>
         </h1>
 
         <p className="mt-4 mb-6 max-w-[560px] text-[15px] text-muted-text md:text-lg">
@@ -48,18 +49,19 @@ export const Hero = () => {
         <div className="grid gap-3.5 sm:w-fit sm:grid-cols-[repeat(2,1fr)]">
           <Link
             href="/contact-us"
-            className="text-center rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 sm:py-3.5 text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 border border-transparent"
+            className="rounded-full border border-transparent bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 sm:py-3.5"
           >
             Find My Mortgage
           </Link>
           <Link
             href="/calculator"
-            className="text-center rounded-full border border-gold px-7 py-3 sm:py-3.5 text-[15px] font-semibold text-white transition hover:bg-gold/10"
+            className="rounded-full border border-gold px-7 py-3 text-center text-[15px] font-semibold text-white transition hover:bg-gold/10 sm:py-3.5"
           >
             Calculate My Mortgage
           </Link>
         </div>
       </div>
+
       <div className="relative z-10 mt-2 px-6 pb-9 md:mt-0">
         <ul className="mx-auto grid max-w-7xl divide-y divide-gold/25 rounded-2xl border border-gold/30 bg-brand-900/60 px-5 backdrop-blur-md md:grid-cols-3 md:divide-x md:divide-y-0 md:rounded-[18px] md:px-0">
           {points.map((point) => (
