@@ -38,17 +38,17 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --color-navy-950: #0a1128;
-  --color-navy-900: #0f1b3d;
-  --color-navy-700: #1e2f5e;
-  --color-gold: #d4b77a;
-  --color-gold-light: #ead9a8;
-  --color-gold-dark: #b8975a;
-  --color-ivory: #f8f5ee;
-  --color-ivory-2: #efe8d8;
-  --color-ink: #13204a;
-  --color-ink-soft: #56607f;
-  --color-muted-blue: #9aa5c0;
+  --color-brand-950: #102f26;
+  --color-brand-900: #234d3d;
+  --color-brand-700: #49634a;
+  --color-gold: #c9ae77;
+  --color-gold-light: #d5c095;
+  --color-gold-dark: #9e9164;
+  --color-ivory: #faf8f0;
+  --color-ivory-2: #e8ede5;
+  --color-ink: #102f26;
+  --color-ink-soft: #556b65;
+  --color-muted-text: #e1e5e9;
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -56,6 +56,19 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@theme {
+  --animate-kenburns: kenburns 26s ease-out forwards;
+
+  @keyframes kenburns {
+    from {
+      transform: scale(1.12);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
 }
 
 :root {

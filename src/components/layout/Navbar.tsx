@@ -54,7 +54,7 @@ export function NavbarDemo() {
           <NavbarButton
             href="/contact-us"
             variant="primary"
-            className="rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 text-navy-950"
+            className="rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 text-brand-950"
           >
             Talk to an Advisor
           </NavbarButton>
@@ -86,7 +86,7 @@ export function NavbarDemo() {
                 </Link>
 
                 {item.children && (
-                  <div className="mt-2 flex flex-col gap-2 border-l border-navy-700 pl-4">
+                  <div className="mt-2 flex flex-col gap-2 border-l border-brand-700 pl-4">
                     {item.children.map((child) => (
                       <Link
                         key={child.link}
@@ -106,7 +106,7 @@ export function NavbarDemo() {
               href="/contact-us"
               onClick={() => setIsMobileMenuOpen(false)}
               variant="primary"
-              className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark text-navy-950"
+              className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark text-brand-950"
             >
               Talk to an Advisor
             </NavbarButton>

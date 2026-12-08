@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const Footer = () => {
   return (
-    <footer className="border-t border-gold-dark bg-navy-900 pt-[72px] pb-7 text-sm text-muted-blue">
+    <footer className="border-t border-gold-dark bg-brand-900 pt-[72px] pb-7 text-sm text-muted-text">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>

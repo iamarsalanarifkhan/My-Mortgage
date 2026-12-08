@@ -99,7 +99,7 @@ export const NavBody = ({ children, className, visible }: NavBodyProps) => {
       }}
       className={cn(
         "relative z-[60] mx-auto hidden w-full max-w-7xl flex-row items-center justify-between self-start rounded-full bg-transparent px-6 py-3 xl:flex",
-        visible && "bg-navy-950/90",
+        visible && "bg-brand-950/90",
         className,
       )}
     >
@@ -155,7 +155,7 @@ export const NavItems = ({ items, className, onItemClick }: NavItemsProps) => {
                     key={child.link}
                     href={child.link}
                     onClick={onItemClick}
-                    className="block rounded-lg px-4 py-2.5 text-sm text-navy-950 transition-colors hover:bg-navy-950 hover:text-white"
+                    className="block rounded-lg px-4 py-2.5 text-sm text-brand-950 transition-colors hover:bg-brand-950 hover:text-white"
                   >
                     {child.name}
                   </Link>
@@ -186,7 +186,7 @@ export const MobileNav = ({ children, className, visible }: MobileNavProps) => {
       }}
       className={cn(
         "relative z-50 mx-auto flex w-full flex-col items-center justify-between bg-transparent px-4 py-3 xl:hidden",
-        visible && "bg-navy-950/90",
+        visible && "bg-brand-950/90",
         className,
       )}
     >
@@ -224,7 +224,7 @@ export const MobileNavMenu = ({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           className={cn(
-            "absolute inset-x-0 top-full z-50 mt-2 flex max-h-[75vh] w-full flex-col items-start justify-start gap-4 overflow-y-auto rounded-2xl border border-navy-700 bg-navy-950 px-5 py-6",
+            "absolute inset-x-0 top-full z-50 mt-2 flex max-h-[75vh] w-full flex-col items-start justify-start gap-4 overflow-y-auto rounded-2xl border border-brand-700 bg-brand-950 px-5 py-6",
             className,
           )}
         >

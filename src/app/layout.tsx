@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${cormorant.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-navy-950">{children}</body>
+      <body className="min-h-full flex flex-col bg-brand-950">{children}</body>
     </html>
   );
 }
