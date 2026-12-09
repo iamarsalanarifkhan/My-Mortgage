@@ -49,13 +49,13 @@ export const Hero = () => {
         <div className="grid gap-3.5 sm:w-fit sm:grid-cols-[repeat(2,1fr)]">
           <Link
             href="/contact-us"
-            className="rounded-full border border-transparent bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 sm:py-3.5"
+            className="rounded-full border border-transparent bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 sm:py-3.5 active:-translate-y-px active:brightness-110"
           >
             Find My Mortgage
           </Link>
           <Link
             href="/calculator"
-            className="rounded-full border border-gold px-7 py-3 text-center text-[15px] font-semibold text-white transition hover:bg-gold/10 sm:py-3.5"
+            className="rounded-full border border-gold px-7 py-3 text-center text-[15px] font-semibold text-white transition hover:bg-gold/10 sm:py-3.5 active:bg-gold/10"
           >
             Calculate My Mortgage
           </Link>

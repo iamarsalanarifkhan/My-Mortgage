@@ -1,7 +1,8 @@
 import { Footer } from "@/components/layout/Footer";
 import { NavbarDemo } from "@/components/layout/Navbar";
-import { Hero } from "@/components/sections/Hero";
-import { Products } from "@/components/sections/Products";
+import { Hero } from "@/components/home/Hero";
+import { Products } from "@/components/home/Products";
+import { Steps } from "@/components/home/Steps";
 export default function Home() {
   return (
     <main>
@@ -9,6 +10,7 @@ export default function Home() {
       <main>
         <Hero />
         <Products />
+        <Steps />
       </main>
       <Footer />
     </main>

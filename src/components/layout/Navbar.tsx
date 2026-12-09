@@ -106,7 +106,7 @@ export function NavbarDemo() {
               href="/contact-us"
               onClick={() => setIsMobileMenuOpen(false)}
               variant="primary"
-              className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark text-brand-950"
+              className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark text-brand-950 active:-translate-y-0.5 active:brightness-110"
             >
               Talk to an Advisor
             </NavbarButton>
