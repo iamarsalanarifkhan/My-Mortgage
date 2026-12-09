@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export const Footer = () => {
   return (
@@ -6,13 +7,20 @@ export const Footer = () => {
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <Link href="/" className="flex items-center py-1">
-              <span className="font-heading text-2xl text-white">
-                My<span className="text-gold">Mortgage</span>
-              </span>
+            <Link
+              href="/"
+              className="relative z-20 mr-4 flex items-center px-2 py-1"
+            >
+              <Image
+                src="/images/glide-mortgage-logo.png"
+                alt="Glide Mortgage Logo"
+                width={130}
+                height={53}
+                className="w-[130px] h-auto"
+              />
             </Link>
             <p className="mt-4 max-w-xs">
-              MyMortgage is a mortgage brokerage in Dubai, helping homebuyers,
+              Glide Mortgage is a mortgage brokerage in Dubai, helping homebuyers,
               property investors and homeowners explore home financing options
               across the UAE.
             </p>
@@ -118,7 +126,7 @@ export const Footer = () => {
             <p className="mb-2 font-heading text-xl font-semibold text-ivory">
               Contact
             </p>
-            <p>My Mortgage Broker LLC</p>
+            <p>Glide Mortgage Broker LLC</p>
             <p>Dubai, UAE</p>
             <p>Phone, address and hours: to be confirmed by client</p>
           </address>
@@ -126,12 +134,12 @@ export const Footer = () => {
 
         <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs md:flex-row md:justify-between">
           <p className="md:max-w-xl">
-            MyMortgage acts as a mortgage intermediary, not a lender. All
+            Glide Mortgage acts as a mortgage intermediary, not a lender. All
             financing is subject to lender eligibility, property valuation,
             applicable terms and final approval. Rates and fees may change.
           </p>
           <p>
-            &copy; {new Date().getFullYear()} My Mortgage Broker LLC.
+            &copy; {new Date().getFullYear()} Glide Mortgage Broker LLC.
             <Link
               href="/privacy-policy"
               className="ml-3 transition-colors hover:text-gold"
