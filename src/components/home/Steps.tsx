@@ -34,7 +34,7 @@ export const Steps = () => {
                   <h3 className="mt-3.5 mb-2.5 font-heading text-2xl font-semibold text-white">
                     {step.title}
                   </h3>
-                  <p className="text-[14.5px] text-muted-text">
+                  <p className="text-[15px] text-muted-text">
                     {step.description}
                   </p>
                 </article>
@@ -42,7 +42,7 @@ export const Steps = () => {
             );
           })}
         </ol>
-        
+
         <Link
           href="/contact-us"
           className="rounded-full border border-transparent bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 sm:py-3.5 active:-translate-y-px active:brightness-110 inline-block"

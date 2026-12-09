@@ -25,17 +25,26 @@ export const WhyChoose = () => {
               description="One point of contact. Clear explanations. Support at every stage of your mortgage."
             />
 
-            <ul>
+            <ul className="mt-8 mb-8 space-y-4">
               {whyChoose.map((choice) => {
                 const ChoiceIcon = choice.icon;
                 return (
-                  <li key={choice.title}>
+                  <li
+                    key={choice.title}
+                    className="flex items-start gap-5 rounded-[18px] border border-ivory-2 bg-white p-6"
+                  >
+                    <div className="shrink-0 pt-1">
+                      <ChoiceIcon className="text-gold-dark" size={28} />
+                    </div>
+
                     <article>
-                      <div>
-                        <ChoiceIcon className="text-gold" size={24} />
-                      </div>
-                      <h3>{choice.title}</h3>
-                      <p>{choice.description}</p>
+                      <h3 className="font-heading text-xl font-semibold text-ink">
+                        {choice.title}
+                      </h3>
+
+                      <p className="mt-2 text-[15px] leading-6 text-ink-soft">
+                        {choice.description}
+                      </p>
                     </article>
                   </li>
                 );
@@ -44,7 +53,7 @@ export const WhyChoose = () => {
 
             <Link
               href="/contact-us"
-              className="rounded-full border border-transparent bg-linear-to-br from-gold-light to-gold-dark px-7 py-3 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 sm:py-3.5 active:-translate-y-px active:brightness-110 inline-block"
+              className="inline-block rounded-full bg-brand-950 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-brand-900 hover:-translate-y-0.5 active:bg-brand-900 active:-translate-y-0.5"
             >
               Talk to a Mortgage Advisor
             </Link>
