@@ -3,6 +3,7 @@ import { NavbarDemo } from "@/components/layout/Navbar";
 import { Hero } from "@/components/home/Hero";
 import { Products } from "@/components/home/Products";
 import { Steps } from "@/components/home/Steps";
+import { WhyChoose } from "@/components/home/WhyChoose";
 export default function Home() {
   return (
     <main>
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <Products />
         <Steps />
+        <WhyChoose />
       </main>
       <Footer />
     </main>

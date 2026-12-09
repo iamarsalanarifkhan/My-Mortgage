@@ -11,6 +11,8 @@ import {
 
 import React, { useRef, useState } from "react";
 
+import Image from "next/image";
+
 interface NavbarProps {
   children: React.ReactNode;
   className?: string;
@@ -252,9 +254,13 @@ export const MobileNavToggle = ({
 export const NavbarLogo = () => {
   return (
     <Link href="/" className="relative z-20 mr-4 flex items-center px-2 py-1">
-      <span className="font-heading text-2xl text-white">
-        My<span className="text-gold">Mortgage</span>
-      </span>
+      <Image
+        src="/images/glide-mortgage-logo.png"
+        alt="Glide Mortgage Logo"
+        width={130}
+        height={60}
+        priority
+      />
     </Link>
   );
 };
