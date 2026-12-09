@@ -258,8 +258,8 @@ export const NavbarLogo = () => {
         src="/images/glide-mortgage-logo.png"
         alt="Glide Mortgage Logo"
         width={130}
-        height={60}
-        priority
+        height={53}
+        className="w-[130px] h-auto"
       />
     </Link>
   );
