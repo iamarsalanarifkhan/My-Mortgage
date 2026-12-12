@@ -6,7 +6,7 @@ import { Steps } from "@/components/home/Steps";
 import { WhyChoose } from "@/components/home/WhyChoose";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Faqs } from "@/components/home/Faqs";
-import { ContactForm } from "@/components/home/ContactForm";
+import { Contact } from "@/components/home/Contact";
 export default function Home() {
   return (
     <main>
@@ -18,7 +18,7 @@ export default function Home() {
         <WhyChoose />
         <Testimonials />
         <Faqs />
-        <ContactForm />
+        <Contact />
       </main>
       <Footer />
     </main>
