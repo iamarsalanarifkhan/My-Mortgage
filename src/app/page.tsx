@@ -7,6 +7,7 @@ import { WhyChoose } from "@/components/home/WhyChoose";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Faqs } from "@/components/home/Faqs";
 import { Contact } from "@/components/home/Contact";
+import { Calculator } from "@/components/home/Calculator";
 export default function Home() {
   return (
     <main>
@@ -16,6 +17,7 @@ export default function Home() {
         <Products />
         <Steps />
         <WhyChoose />
+        <Calculator />
         <Testimonials />
         <Faqs />
         <Contact />
