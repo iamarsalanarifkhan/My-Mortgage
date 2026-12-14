@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
+import { SmoothScroll } from "@/components/shared/SmoothScroll";
+
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],
@@ -24,7 +26,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${cormorant.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-brand-950">{children}</body>
+      <body className="min-h-full flex flex-col bg-brand-950">
+        <SmoothScroll>{children}</SmoothScroll>
+      </body>
     </html>
   );
 }
