@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeader } from "../shared/SectionHeader";
 import { Reveal } from "../shared/Reveal";
+import { AnimatedNumber } from "../shared/AnimatedNumber";
+import { goldButton } from "@/lib/button-styles";
 
 
 export const Calculator = () => {
@@ -33,7 +35,7 @@ export const Calculator = () => {
       />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16">
-        <Reveal>
+        <Reveal type="left">
           <div>
             <SectionHeader
               dark
@@ -57,7 +59,7 @@ export const Calculator = () => {
           </div>
         </Reveal>
 
-        <Reveal delay={0.15}>
+        <Reveal type="right" delay={0.15}>
           <div className="rounded-3xl border border-gold/35 bg-brand-900 p-6 shadow-[0_30px_80px_rgba(0,0,0,0.4)] sm:p-8.5">
             <div className="mb-5">
               <label
@@ -120,19 +122,14 @@ export const Calculator = () => {
                 className="my-1 text-5xl leading-[1.1] font-semibold text-gold-light sm:text-[52px]"
               >
                 <span className="">AED</span>{" "}
-                {isValid
-                  ? monthlyPayment.toLocaleString("en-US", {
-                      minimumFractionDigits: 2,
-                      maximumFractionDigits: 2,
-                    })
-                  : "-"}
+                {isValid ? <AnimatedNumber value={monthlyPayment} /> : "-"}
               </p>
               <p className="mb-5 text-xs text-muted-text">
                 Estimates only. Fees and rate changes may affect costs.
               </p>
               <Link
                 href="/contact-us"
-                className="block w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 py-3.5 text-center text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 active:-translate-y-px active:brightness-110"
+                className={`${goldButton} w-full`}
               >
                 Talk to an Advisor
               </Link>

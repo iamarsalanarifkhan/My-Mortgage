@@ -10,7 +10,7 @@ import { Contact } from "@/components/home/Contact";
 import { Calculator } from "@/components/home/Calculator";
 export default function Home() {
   return (
-    <main>
+    <main className="overflow-x-clip">
       <NavbarDemo />
       <main>
         <Hero />

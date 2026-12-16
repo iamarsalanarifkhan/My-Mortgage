@@ -15,6 +15,9 @@ import Link from "next/link";
 
 import { IconChevronDown } from "@tabler/icons-react";
 
+import { goldButton } from "@/lib/button-styles";
+
+
 export function NavbarDemo() {
   const navItems = [
     { name: "Home", link: "/" },
@@ -54,7 +57,7 @@ export function NavbarDemo() {
           <NavbarButton
             href="/contact-us"
             variant="primary"
-            className="rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 text-brand-950"
+            className={goldButton}
           >
             Talk to an Advisor
           </NavbarButton>
@@ -106,7 +109,7 @@ export function NavbarDemo() {
               href="/contact-us"
               onClick={() => setIsMobileMenuOpen(false)}
               variant="primary"
-              className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark text-brand-950 active:-translate-y-0.5 active:brightness-110"
+              className={`${goldButton} w-full`}
             >
               Talk to an Advisor
             </NavbarButton>

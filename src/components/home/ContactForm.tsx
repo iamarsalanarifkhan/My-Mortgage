@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { goldButton } from "@/lib/button-styles";
+import { motion } from "motion/react";
 
 import {
   contactSchema,
@@ -158,15 +160,20 @@ export const ContactForm = () => {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full rounded-full bg-linear-to-br from-gold-light to-gold-dark px-7 py-3.5 text-[15px] font-semibold text-brand-950 transition hover:-translate-y-px hover:brightness-110 active:-translate-y-px active:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
+        className={`${goldButton} w-full disabled:cursor-not-allowed disabled:opacity-60`}
       >
         {isSubmitting ? "Submitting..." : "Request a Callback"}
       </button>
 
       {submitStatus === "success" && (
-        <p role="status" className="text-center font-medium text-ink">
+        <motion.p
+          role="status"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-center font-medium text-ink"
+        >
           Thank you! Your request has been received.
-        </p>
+        </motion.p>
       )}
 
       {submitStatus === "error" && (
