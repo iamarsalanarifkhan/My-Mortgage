@@ -10,7 +10,7 @@ export const WhyChoose = () => {
     <section className="bg-ivory-2 py-26 text-ink">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-          <Reveal delay={0.15} type="curtain">
+          <Reveal delay={0.25} type="curtain">
             <div className="overflow-hidden rounded-2xl aspect-4/5">
               <Image
                 src="/images/why-choose.jpg"
