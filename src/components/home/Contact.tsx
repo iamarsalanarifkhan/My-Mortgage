@@ -1,11 +1,15 @@
 import Image from "next/image";
 import { ContactForm } from "./ContactForm";
 import { Reveal } from "../shared/Reveal";
+import GridBackgroundDemo from "../ui/grid-background-demo";
 
 export const Contact = () => {
   return (
-    <section className="bg-brand-950 py-26">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="bg-brand-950 py-26 relative">
+      <div className="absolute inset-0 z-0">
+        <GridBackgroundDemo />
+      </div>
+      <div className="relative mx-auto max-w-7xl px-6">
         <Reveal type="scale">
           <div className="grid overflow-hidden rounded-[30px] border border-gold-dark shadow-2xl lg:grid-cols-[1fr_1.05fr]">
             <div className="relative flex min-h-[300px] flex-col justify-end bg-brand-900 px-6 py-9 lg:min-h-[420px] lg:px-11 lg:py-14 overflow-hidden">

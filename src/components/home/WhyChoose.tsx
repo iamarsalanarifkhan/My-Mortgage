@@ -4,11 +4,16 @@ import Link from "next/link";
 import Image from "next/image";
 import { Reveal, RevealItem } from "../shared/Reveal";
 import { goldButton } from "@/lib/button-styles";
+import { AuroraBackground } from "../ui/aurora-background";
+
 
 export const WhyChoose = () => {
   return (
-    <section className="bg-ivory-2 py-26 text-ink">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="py-26 text-ink relative overflow-hidden">
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <AuroraBackground />
+      </div>
+      <div className="mx-auto max-w-7xl px-6 relative z-10">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <Reveal delay={0.25} type="curtain">
             <div className="overflow-hidden rounded-2xl aspect-4/5">

@@ -4,9 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeader } from "../shared/SectionHeader";
 import { Reveal } from "../shared/Reveal";
-import { AnimatedNumber } from "../shared/AnimatedNumber";
+import { AnimatedNumber } from "@/lib/AnimatedNumber";
 import { goldButton } from "@/lib/button-styles";
-
+import GridBackgroundDemo from "../ui/grid-background-demo";
 
 export const Calculator = () => {
   const [loan, setLoan] = useState(1220000);
@@ -29,6 +29,9 @@ export const Calculator = () => {
 
   return (
     <section className="relative overflow-hidden bg-brand-950 py-26">
+      <div className="absolute inset-0 z-0">
+        <GridBackgroundDemo />
+      </div>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-25 -right-50 h-[700px] w-[700px] bg-[radial-gradient(closest-side,rgba(201,174,119,0.16),transparent)]"
@@ -127,10 +130,7 @@ export const Calculator = () => {
               <p className="mb-5 text-xs text-muted-text">
                 Estimates only. Fees and rate changes may affect costs.
               </p>
-              <Link
-                href="/contact-us"
-                className={`${goldButton} w-full`}
-              >
+              <Link href="/contact-us" className={`${goldButton} w-full`}>
                 Talk to an Advisor
               </Link>
             </div>
