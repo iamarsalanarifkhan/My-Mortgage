@@ -15,6 +15,7 @@ export const WhyChoose = () => {
               <Image
                 src="/images/why-choose.jpg"
                 alt="Mortgage advisor discussing home financing with a couple"
+                loading="eager"
                 width={1400}
                 height={1750}
                 className="h-full w-full object-cover"

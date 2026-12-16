@@ -19,6 +19,7 @@ export const Hero = () => {
           src="/images/hero.jpg"
           alt=""
           fill
+          loading="eager"
           priority
           className="object-cover animate-kenburns motion-reduce:animate-none"
         />
