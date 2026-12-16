@@ -6,7 +6,6 @@ import { SectionHeader } from "../shared/SectionHeader";
 import { Reveal } from "../shared/Reveal";
 import { AnimatedNumber } from "@/lib/AnimatedNumber";
 import { goldButton } from "@/lib/button-styles";
-import GridBackgroundDemo from "../ui/grid-background-demo";
 
 export const Calculator = () => {
   const [loan, setLoan] = useState(1220000);
@@ -29,12 +28,9 @@ export const Calculator = () => {
 
   return (
     <section className="relative overflow-hidden bg-brand-950 py-26">
-      <div className="absolute inset-0 z-0">
-        <GridBackgroundDemo />
-      </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-25 -right-50 h-[700px] w-[700px] bg-[radial-gradient(closest-side,rgba(201,174,119,0.16),transparent)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_50%,#C9AE7726,transparent_65%)]"
       />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16">

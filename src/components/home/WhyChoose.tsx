@@ -9,10 +9,10 @@ import { AuroraBackground } from "../ui/aurora-background";
 
 export const WhyChoose = () => {
   return (
-    <section className="py-26 text-ink relative overflow-hidden">
-      <div className="absolute inset-0 z-0 pointer-events-none">
+    <section className="bg-ivory-2 py-26 text-ink relative overflow-hidden">
+      {/* <div className="absolute inset-0 z-0 pointer-events-none">
         <AuroraBackground />
-      </div>
+      </div> */}
       <div className="mx-auto max-w-7xl px-6 relative z-10">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <Reveal delay={0.25} type="curtain">
