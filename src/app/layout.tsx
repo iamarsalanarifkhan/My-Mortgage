@@ -6,6 +6,7 @@ import { SmoothScroll } from "@/components/shared/SmoothScroll";
 import { ScrollProgress } from "@/components/shared/ScrollProgress";
 import { ScrollToTop } from "@/components/shared/ScrollToTop";
 
+
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],

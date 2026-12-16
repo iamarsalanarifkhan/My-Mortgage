@@ -5,7 +5,7 @@ import GridBackgroundDemo from "../ui/grid-background-demo";
 
 export const Contact = () => {
   return (
-    <section className="bg-brand-950 py-26 relative">
+    <section id="contact-us" className="bg-brand-950 py-26 relative">
       <div className="absolute inset-0 z-0">
         <GridBackgroundDemo />
       </div>

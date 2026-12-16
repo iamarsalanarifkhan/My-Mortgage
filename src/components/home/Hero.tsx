@@ -65,7 +65,7 @@ export const Hero = () => {
           <Link href="/contact-us" className={goldButton}>
             Find My Mortgage
           </Link>
-          <Link href="/calculator" className={outlineButton}>
+          <Link href="#calculator" className={outlineButton}>
             Calculate My Mortgage
           </Link>
         </div>

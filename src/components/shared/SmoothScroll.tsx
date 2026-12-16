@@ -6,7 +6,7 @@ import "lenis/dist/lenis.css";
 
 export const SmoothScroll = ({ children }: { children: ReactNode }) => {
   return (
-    <ReactLenis root>
+    <ReactLenis root options={{ anchors: true }}>
       <MotionConfig reducedMotion="user">{children}</MotionConfig>
     </ReactLenis>
   );

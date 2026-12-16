@@ -27,7 +27,10 @@ export const Calculator = () => {
   }
 
   return (
-    <section className="relative overflow-hidden bg-brand-950 py-26">
+    <section
+      id="calculator"
+      className="relative overflow-hidden bg-brand-950 py-26"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_50%,#C9AE7726,transparent_65%)]"

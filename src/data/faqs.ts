@@ -55,7 +55,7 @@ export const faqs: Faq[] = [
   },
   {
     id: 9,
-    question: "Does MyMortgage charge a fee?",
+    question: "Does Glide Mortgage charge a fee?",
     answer:
       "Ask your advisor for a clear breakdown of any applicable brokerage, lender and third-party fees before proceeding.",
   },
