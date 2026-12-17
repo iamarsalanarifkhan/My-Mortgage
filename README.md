@@ -3,7 +3,7 @@
 
 ### Modern Mortgage Web Application
 
-A personal frontend development project built with Next.js, React.js, TypeScript, and Tailwind CSS.
+An ongoing freelance web development project built with Next.js, React.js, TypeScript, and Tailwind CSS.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -25,9 +25,10 @@ This project represents my ongoing transition into modern frontend development, 
 
 **Currently in Development**
 
-This is an independent personal portfolio project. New features, interface improvements, and technical enhancements are being developed progressively.
+Glide Mortgage is an ongoing freelance web development project. New features, interface improvements, and technical enhancements are being developed progressively.
 
-It is not a commercial mortgage or financial advisory service.
+The live preview represents a development-stage version of the project.
+
 
 ## Key Features
 
