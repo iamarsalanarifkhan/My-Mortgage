@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Glide Mortgage
+
+### Modern Mortgage Web Application
+
+A personal frontend development project built with Next.js, React.js, TypeScript, and Tailwind CSS.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+## Live Demo
+
+[Explore Glide Mortgage](https://my-mortgage-two.vercel.app/)
+
+## Project Overview
+
+Glide Mortgage is a modern mortgage-focused web application designed to demonstrate practical frontend development skills, responsive web design, reusable components, and interactive user interfaces.
+
+This project represents my ongoing transition into modern frontend development, building upon more than 10 years of professional web development experience.
+
+## Project Status
+
+**Currently in Development**
+
+This is an independent personal portfolio project. New features, interface improvements, and technical enhancements are being developed progressively.
+
+It is not a commercial mortgage or financial advisory service.
+
+## Key Features
+
+- Modern and responsive user interface
+- Mortgage calculator interface
+- Reusable React components
+- Responsive navigation
+- Smooth scrolling and section animations
+- TypeScript-based development
+- Tailwind CSS styling
+- Vercel deployment
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React application framework |
+| React.js | Component-based UI development |
+| TypeScript | Type-safe development |
+| JavaScript | Interactive functionality |
+| Tailwind CSS | Responsive styling |
+| HTML5 | Semantic page structure |
+| CSS3 | Visual styling and animations |
+| Git | Version control |
+| GitHub | Source code management |
+| Vercel | Hosting and deployment |
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/iamarsalanarifkhan/glide-mortgage.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd glide-mortgage
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Future Enhancements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Additional mortgage-related functionality
+- Improved calculator functionality and validation
+- Accessibility improvements
+- Performance optimization
+- SEO and metadata improvements
+- Additional reusable components
+- Cross-browser testing
+- Further UI and UX refinements
 
-## Learn More
+## Learning Objectives
 
-To learn more about Next.js, take a look at the following resources:
+This project focuses on strengthening practical experience in:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Modern frontend development
+- React.js and Next.js
+- TypeScript
+- Component-based architecture
+- Responsive web design
+- Interactive web applications
+- Website performance optimization
+- Git and GitHub workflows
+- Application deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## About the Developer
 
-## Deploy on Vercel
+**Muhammad Arsalan Arif**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Frontend Developer | Senior WordPress & WooCommerce Developer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Karachi, Pakistan
+
+I am a web developer with over 10 years of professional experience in website development, WordPress, WooCommerce, responsive interfaces, corporate websites, and eCommerce solutions.
+
+I am currently expanding my expertise in modern frontend technologies through hands-on projects using React.js, Next.js, TypeScript, and Tailwind CSS.
+
+Open to professional opportunities in frontend development, WordPress development, WooCommerce development, and web development.
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/arsalanarifkhan/)
+- [GitHub](https://github.com/iamarsalanarifkhan/)
+- [Glide Mortgage — Live Demo](https://my-mortgage-two.vercel.app/)
+
+---
+
+Designed and developed by Muhammad Arsalan Arif.
+
+Built with a focus on responsive design, maintainable code, and continuous learning.
